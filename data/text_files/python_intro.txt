@@ -1,0 +1,15 @@
+Python: A Brief History
+
+1980s (Late) – Dutch programmer Guido van Rossum began working on a new scripting language as a hobby project, inspired by ABC, a teaching language.
+
+1991 – Python 1.0 was released. It featured exceptions, functions, and core data types like lists and dictionaries.
+
+2000 – Python 2.0 introduced features like list comprehensions and garbage collection via reference counting. Python 2 became very popular but later faced issues with maintainability and consistency.
+
+2008 – Python 3.0 ("Python 3000") was released. It was not backward compatible with Python 2, aiming to fix design flaws. This led to a long transition period.
+
+2020 – Python 2 officially reached end of life on January 1, 2020.
+
+2020s – Python 3 became dominant. Major releases (like 3.9, 3.10, 3.11) introduced pattern matching, performance improvements, and typing enhancements.
+
+Today – Python is one of the most popular languages worldwide, used in web development, data science, machine learning, automation, and more.

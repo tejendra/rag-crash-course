@@ -1,0 +1,23 @@
+A Brief History of AI
+
+1940s–50s – Foundations laid with work by Alan Turing (Turing Test, 1950) and early computers. Turing proposed machines could simulate any human task given enough processing power.
+
+1956 – The term "Artificial Intelligence" was coined at the Dartmouth Conference by John McCarthy, considered the birth of AI as a field.
+
+1950s–70s – Early AI programs solved puzzles, played games (like chess), and proved theorems. But expectations exceeded reality, leading to limited progress.
+
+1970s–80s (First AI Winter) – Funding and interest dropped due to unmet promises and slow progress.
+
+1980s – Rise of expert systems, rule-based programs used in business and medicine. Commercial interest returned briefly.
+
+Late 1980s–90s (Second AI Winter) – Expert systems proved expensive and brittle. Again, funding and hype declined.
+
+1997 – IBM's Deep Blue defeated world chess champion Garry Kasparov, marking a milestone in symbolic AI.
+
+2010s – Deep learning (neural networks with many layers) powered a major AI revival. Successes in image recognition, speech recognition, and natural language processing (NLP).
+
+2012 – ImageNet breakthrough by a deep neural network (AlexNet) dramatically improved image classification.
+
+2016 – AlphaGo by DeepMind beat the world champion in Go, a game once thought too complex for machines.
+
+2020s – Large language models (LLMs) like GPT-3 and GPT-4 demonstrated human-like text generation. AI is now used in chatbots, self-driving cars, medicine, art, and more.
